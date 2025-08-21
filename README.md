@@ -19,7 +19,7 @@ These results suggest that crowdfunding platforms can improve cooperative behavi
 ---
 
 ## Repository Contents
-- `data_digitalwordbehavior_13112024.xlsx` — Experimental dataset.  
+- `data_digitalwordbehavior.xlsx` — Experimental dataset.  
 - `code.do` — Stata code for data analysis and replication of results.  
 
 ---
@@ -56,11 +56,11 @@ You will need:
 
 3. Run the `.do` file:
    ```stata
-   do electronicwordbehavior_code.do
+   do code.do
    ```
 
 The code will:
-- Load the experimental data from `data_electronicwordbehavior_13112024.xlsx`
+- Load the experimental data from `data_digitalwordbehavior.xlsx`
 - Process and clean the data
 - Reproduce the main tables and figures from the paper
 
