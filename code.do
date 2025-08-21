@@ -17,9 +17,9 @@ set pformat %3.2f
 
 set sformat %4.2f
 
-cd "C:\Users\jruizmor\OneDrive - WU Wien\02 Effects of information in public digital channels\03 Data"
+cd ""
 
-import excel  data_electronicwordbehavior_13112024, firstrow
+import excel  experimentaldata_digitalwordbehavior, firstrow
 
 *** SECTION O: ENCODING AND GENERATING VARIABLES
 
