@@ -46,6 +46,72 @@ The script creates the following files under `output/`:
 
 Generated outputs are intentionally excluded from version control through `.gitignore`.
 
+## Data Dictionary
+
+Restored from the previous README and updated to match the current Excel file. The table lists all 59 columns in `experimentaldata_digitalwordbehavior.xlsx` (1,020 rows). Names, types, and examples were checked against the workbook; descriptions are retained from the previous dictionary.
+
+| Excel variable | Data type | Example value | Description |
+|---|---|---|---|
+| `participant_code` | object | `05ahm41o` | Unique participant identifier |
+| `group_id` | int64 | `2` | Experimental group number |
+| `participant_treatment` | object | `4G_EE_NC` | Two treatments possible: `4G_EE_NC_OB` indicates participants shown social information; `4G_EE_NC` is baseline |
+| `session_code` | object | `gqq8pvvj` | Session identifier |
+| `round` | int64 | `1` | Round number |
+| `render_order` | int64 | `1` | Order in which the four public accounts were displayed |
+| `priv_acc_contrib` | int64 | `44` | Contribution to private account |
+| `pub_sq_contrib` | int64 | `44` | Contribution to public square account |
+| `pub_diam_contrib` | int64 | `44` | Contribution to public diamond account |
+| `pub_rect_contrib` | int64 | `44` | Contribution to public rectangle account |
+| `pub_trap_contrib` | int64 | `44` | Contribution to public trapezoid account |
+| `twice_priv_acc_contrib` | int64 | `88` | Twice the private account contribution |
+| `total_contrib` | int64 | `0` | Total contribution in the round |
+| `round_payoff` | int64 | `252` | Payoff earned in the round |
+| `count_contrib_sq` | int64 | `11` | Number of people outside the group contributing to the public square |
+| `count_contrib_diam` | int64 | `13` | Number of people outside the group contributing to the public diamond |
+| `count_contrib_rect` | int64 | `15` | Number of people outside the group contributing to the public rectangle |
+| `count_contrib_trap` | int64 | `12` | Number of people outside the group contributing to the public trapezoid |
+| `group_priv_acc_contrib` | int64 | `384` | Group-level private account contributions |
+| `group_pub_sq_contrib` | int64 | `124` | Group-level public square contributions |
+| `group_pub_diam_contrib` | int64 | `134` | Group-level public diamond contributions |
+| `group_pub_rect_contrib` | int64 | `129` | Group-level public rectangle contributions |
+| `group_pub_trap_contrib` | int64 | `109` | Group-level public trapezoid contributions |
+| `bonus_sq_valid` | int64 | `0` | Whether the threshold was reached for the public square |
+| `bonus_diam_valid` | int64 | `1` | Whether the threshold was reached for the public diamond |
+| `bonus_rect_valid` | int64 | `0` | Whether the threshold was reached for the public rectangle |
+| `bonus_trap_valid` | int64 | `0` | Whether the threshold was reached for the public trapezoid |
+| `participants_in_session` | int64 | `24` | Number of participants in the session |
+| `total_bonus` | int64 | `1` | Total bonus earned in the round |
+| `group_id_session` | object | `gqq8pvvj2` | Group-session identifier |
+| `total_contribution` | int64 | `176` | Total contributions in the round |
+| `free_rider` | int64 | `0` | Indicator for free-riding |
+| `full_contributor` | int64 | `0` | Indicator for contributing to all public goods |
+| `total_contributions_no_diamond` | int64 | `132` | Total contributions excluding diamond |
+| `coord_last_period` | float64 | `1.0` | Coordination indicator from last period |
+| `gender` | object | `Female` | Self-reported gender |
+| `age` | object | `18 - 30` | Self-reported age range |
+| `profession` | object | `University Student` | Self-reported profession |
+| `income` | object | `500 - 1000 euros` | Self-reported monthly income range |
+| `prosoc_help` | object | `Disagree` | Prosociality: agreement with helping others |
+| `prosoc_enjoy` | object | `Strongly disagree` | Prosociality: agreement with enjoying helping others |
+| `prosoc_give_time` | object | `Strongly disagree` | Prosociality: agreement with giving time to others |
+| `prosoc_share` | object | `Disagree` | Prosociality: agreement with sharing resources |
+| `prosoc_feel_good` | object | `Strongly disagree` | Prosociality: agreement with feeling good about helping |
+| `wasteful_square` | int64 | `124` | Contributions exceeding the threshold in the public square |
+| `wasteful_diamond` | int64 | `134` | Contributions exceeding the threshold in the public diamond |
+| `wasteful_rectangle` | int64 | `129` | Contributions exceeding the threshold in the public rectangle |
+| `wasteful_trapezoid` | int64 | `109` | Contributions exceeding the threshold in the public trapezoid |
+| `wasteful_contributions` | int64 | `496` | Total wasteful contributions |
+| `top_square` | int64 | `0` | Indicator: public square received highest contributions |
+| `top_diamond` | int64 | `0` | Indicator: public diamond received highest contributions |
+| `top_rectangle` | int64 | `1` | Indicator: public rectangle received highest contributions |
+| `top_trapezoid` | int64 | `0` | Indicator: public trapezoid received highest contributions |
+| `last_square` | int64 | `1` | Indicator: public square received lowest contributions |
+| `last_diamond` | int64 | `0` | Indicator: public diamond received lowest contributions |
+| `last_rectangle` | int64 | `0` | Indicator: public rectangle received lowest contributions |
+| `last_trapezoid` | int64 | `0` | Indicator: public trapezoid received lowest contributions |
+| `provision_rate` | int64 | `1` | Indicator for whether a good was provided |
+| `display_error_var` | int64 | `0` | Internal variable for error checking |
+
 ## Analysis definitions
 
 - `ptreat`: 0 = Control (`4G_EE_NC`); 1 = Treatment (`4G_EE_NC_OB`).
